@@ -8,7 +8,7 @@ Tool: Claude (Anthropic; Claude Sonnet 5.5), used as a coding assistant.
 
 ## What I did myself
 - Explored and chosed the project question, the methods, and the disease area labels.
-- Ran, read and interpreted every result; wrote the interpretation cells.
+- Ran, read and interpreted every result.
 - Wrote the report, demo narration and presentation talk in my own words.
 
 ## How I checked AI output
