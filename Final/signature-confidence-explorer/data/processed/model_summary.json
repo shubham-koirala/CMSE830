@@ -1,0 +1,245 @@
+{
+ "M": 200,
+ "chosen_M": [
+  200,
+  200,
+  50,
+  200,
+  100
+ ],
+ "n_rows": 137000,
+ "n_diseases": 137,
+ "models": [
+  {
+   "model": "overall mean",
+   "RMSE": 35.6247,
+   "RMSE_sd": 0.4605,
+   "MAE": 32.8441,
+   "R2": -0.0045,
+   "R2_sd": 0.0059,
+   "AUC_I2_ge_50": 0.5
+  },
+  {
+   "model": "mean by dataset count",
+   "RMSE": 34.181,
+   "RMSE_sd": 1.0866,
+   "MAE": 30.6181,
+   "R2": 0.0753,
+   "R2_sd": 0.037,
+   "AUC_I2_ge_50": 0.6374
+  },
+  {
+   "model": "linear",
+   "RMSE": 33.2255,
+   "RMSE_sd": 1.23,
+   "MAE": 29.5168,
+   "R2": 0.126,
+   "R2_sd": 0.0479,
+   "AUC_I2_ge_50": 0.7053
+  },
+  {
+   "model": "RBF",
+   "RMSE": 29.2058,
+   "RMSE_sd": 0.8755,
+   "MAE": 24.4059,
+   "R2": 0.3249,
+   "R2_sd": 0.0261,
+   "AUC_I2_ge_50": 0.8044
+  }
+ ],
+ "ablation": [
+  {
+   "model": "linear",
+   "setting": "all features",
+   "R2": 0.126,
+   "RMSE": 33.2255,
+   "R2_drop": 0.0
+  },
+  {
+   "model": "linear",
+   "setting": "without dataset count",
+   "R2": 0.0137,
+   "RMSE": 35.2925,
+   "R2_drop": 0.1124
+  },
+  {
+   "model": "linear",
+   "setting": "without effect size",
+   "R2": 0.1002,
+   "RMSE": 33.7148,
+   "R2_drop": 0.0258
+  },
+  {
+   "model": "linear",
+   "setting": "without significance",
+   "R2": 0.0867,
+   "RMSE": 33.965,
+   "R2_drop": 0.0393
+  },
+  {
+   "model": "linear",
+   "setting": "without disease area",
+   "R2": 0.1291,
+   "RMSE": 33.1719,
+   "R2_drop": -0.003
+  },
+  {
+   "model": "linear",
+   "setting": "dataset count only",
+   "R2": 0.077,
+   "RMSE": 34.1509,
+   "R2_drop": 0.049
+  },
+  {
+   "model": "rbf",
+   "setting": "all features",
+   "R2": 0.3389,
+   "RMSE": 28.8997,
+   "R2_drop": 0.0
+  },
+  {
+   "model": "rbf",
+   "setting": "without dataset count",
+   "R2": 0.0717,
+   "RMSE": 34.2209,
+   "R2_drop": 0.2672
+  },
+  {
+   "model": "rbf",
+   "setting": "without effect size",
+   "R2": 0.1511,
+   "RMSE": 32.7512,
+   "R2_drop": 0.1878
+  },
+  {
+   "model": "rbf",
+   "setting": "without significance",
+   "R2": 0.0891,
+   "RMSE": 33.9194,
+   "R2_drop": 0.2497
+  },
+  {
+   "model": "rbf",
+   "setting": "without disease area",
+   "R2": 0.3692,
+   "RMSE": 28.2237,
+   "R2_drop": -0.0303
+  },
+  {
+   "model": "rbf",
+   "setting": "dataset count only",
+   "R2": 0.0786,
+   "RMSE": 34.1195,
+   "R2_drop": 0.2603
+  }
+ ],
+ "leak_linear_r2": 0.4976128742725631,
+ "by_bin": [
+  {
+   "kbin": "2",
+   "n": 51449.0,
+   "mean_I2": 31.135,
+   "RMSE_RBF": 31.684,
+   "RMSE_bin_mean": 36.628,
+   "share_I2_zero": 0.509
+  },
+  {
+   "kbin": "3-5",
+   "n": 56276.0,
+   "mean_I2": 44.709,
+   "RMSE_RBF": 28.858,
+   "RMSE_bin_mean": 35.145,
+   "share_I2_zero": 0.286
+  },
+  {
+   "kbin": "6-10",
+   "n": 19310.0,
+   "mean_I2": 54.747,
+   "RMSE_RBF": 26.008,
+   "RMSE_bin_mean": 29.711,
+   "share_I2_zero": 0.128
+  },
+  {
+   "kbin": "11-50",
+   "n": 9885.0,
+   "mean_I2": 63.377,
+   "RMSE_RBF": 23.149,
+   "RMSE_bin_mean": 21.718,
+   "share_I2_zero": 0.033
+  },
+  {
+   "kbin": "51+",
+   "n": 80.0,
+   "mean_I2": 60.838,
+   "RMSE_RBF": 29.357,
+   "RMSE_bin_mean": 21.483,
+   "share_I2_zero": 0.038
+  }
+ ],
+ "by_area": [
+  {
+   "category": "Autoimmune and inflammatory",
+   "n_diseases": 20.0,
+   "RMSE_RBF": 27.83,
+   "bias": -0.387
+  },
+  {
+   "category": "Blood cancer",
+   "n_diseases": 9.0,
+   "RMSE_RBF": 32.466,
+   "bias": -3.008
+  },
+  {
+   "category": "Cancer (solid tumor)",
+   "n_diseases": 59.0,
+   "RMSE_RBF": 28.548,
+   "bias": -0.289
+  },
+  {
+   "category": "Cardiovascular and respiratory",
+   "n_diseases": 10.0,
+   "RMSE_RBF": 33.02,
+   "bias": 1.66
+  },
+  {
+   "category": "Digestive, liver and kidney",
+   "n_diseases": 5.0,
+   "RMSE_RBF": 32.888,
+   "bias": 1.641
+  },
+  {
+   "category": "Infection",
+   "n_diseases": 11.0,
+   "RMSE_RBF": 29.324,
+   "bias": -2.394
+  },
+  {
+   "category": "Metabolic and endocrine",
+   "n_diseases": 7.0,
+   "RMSE_RBF": 28.059,
+   "bias": -1.608
+  },
+  {
+   "category": "Neurological and psychiatric",
+   "n_diseases": 10.0,
+   "RMSE_RBF": 26.869,
+   "bias": -0.533
+  },
+  {
+   "category": "Reproductive and pregnancy",
+   "n_diseases": 5.0,
+   "RMSE_RBF": 30.179,
+   "bias": 1.863
+  },
+  {
+   "category": "Skin and connective tissue",
+   "n_diseases": 1.0,
+   "RMSE_RBF": 28.757,
+   "bias": 10.84
+  }
+ ],
+ "zero_spike": {
+  "share": 0.3291021897810219,
+  "mean_pred_for_zero": 26.828475094757177
+ }
+}

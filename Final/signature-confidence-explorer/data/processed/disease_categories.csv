@@ -1,0 +1,351 @@
+disease,category
+Abortion-Habitual,Reproductive and pregnancy
+Acromegaly,Metabolic and endocrine
+Acute-Cellular-Rejection,Autoimmune and inflammatory
+Acute-Kidney-Injury,"Digestive, liver and kidney"
+Acute-Lung-Injury,Cardiovascular and respiratory
+Acute-t-Cell-Mediated-Rejection,Autoimmune and inflammatory
+Adenocarcinoma-of-Esophagus,Cancer (solid tumor)
+Adenoma-Liver-Cell,Cancer (solid tumor)
+Adenoma-Pleomorphic,Cancer (solid tumor)
+Adenoma,Cancer (solid tumor)
+Adenomatous-Polyposis-Coli,Cancer (solid tumor)
+Adenomatous-Polyps,Cancer (solid tumor)
+Adenomyosis,Reproductive and pregnancy
+Adenoviridae-Infections,Infection
+Adrenal-Cortex-Cancer,Cancer (solid tumor)
+Adrenocortical-Carcinoma,Cancer (solid tumor)
+Alagille-Syndrome,"Digestive, liver and kidney"
+Alopecia-Areata,Autoimmune and inflammatory
+Alzheimer-Disease,Neurological and psychiatric
+Amyotrophic-Lateral-Sclerosis,Neurological and psychiatric
+Anemia-Sickle-Cell,Other
+Antiphospholipid-Syndrome,Autoimmune and inflammatory
+Arrhythmogenic-Right-Ventricular-Dysplasia,Cardiovascular and respiratory
+Arthritis-Juvenile,Autoimmune and inflammatory
+Arthritis-Psoriatic,Autoimmune and inflammatory
+Arthritis-Rheumatoid,Autoimmune and inflammatory
+Asthma,Autoimmune and inflammatory
+Astrocytoma,Cancer (solid tumor)
+Atherosclerosis,Cardiovascular and respiratory
+Autoimmune-Lymphoproliferative-Syndrome,Autoimmune and inflammatory
+Bacterial-Infections,Infection
+Barrett-Esophagus,"Digestive, liver and kidney"
+Biliary-Atresia,"Digestive, liver and kidney"
+Bipolar-Disorder,Neurological and psychiatric
+Brain-Lower-Grade-Glioma,Cancer (solid tumor)
+Brain-Neoplasms,Cancer (solid tumor)
+Breast-Neoplasms,Cancer (solid tumor)
+Bronchiolitis-Obliterans-Syndrome,Cardiovascular and respiratory
+Budd-Chiari-Syndrome,Cardiovascular and respiratory
+Burns-Chemical,Skin and connective tissue
+Buschke-Lowenstein-Tumor,Cancer (solid tumor)
+Cachexia,Metabolic and endocrine
+Caliciviridae-Infections,Infection
+Campylobacter-Infections,Infection
+Carcinoid-Tumor,Cancer (solid tumor)
+Carcinoma-Basal-Cell,Cancer (solid tumor)
+Carcinoma-Ductal-Breast,Cancer (solid tumor)
+Carcinoma-Hepatocellular,Cancer (solid tumor)
+Carcinoma-Large-Cell,Cancer (solid tumor)
+Carcinoma-Neuroendocrine,Cancer (solid tumor)
+Carcinoma-Non-Small-Cell-Lung,Cancer (solid tumor)
+Carcinoma-Pancreatic-Ductal,Cancer (solid tumor)
+Carcinoma-Papillary,Cancer (solid tumor)
+Carcinoma-Renal-Cell,Cancer (solid tumor)
+Carcinoma-Signet-Ring-Cell,Cancer (solid tumor)
+Carcinoma-Squamous-Cell,Cancer (solid tumor)
+Cardiomyopathies,Cardiovascular and respiratory
+Cardiomyopathy-Dilated,Cardiovascular and respiratory
+Cardiomyopathy-Hypertrophic,Cardiovascular and respiratory
+Cardiomyopathy-Restrictive,Cardiovascular and respiratory
+Castleman-Disease,Blood cancer
+Celiac-Disease,Autoimmune and inflammatory
+Chickenpox,Infection
+Chlamydia-Infections,Infection
+Cholangiocarcinoma,Cancer (solid tumor)
+Cholangitis-Sclerosing,Autoimmune and inflammatory
+Choledochal-Cyst,"Digestive, liver and kidney"
+Chondroblastoma,Cancer (solid tumor)
+Chorioamnionitis,Infection
+Choroid-Plexus-Carcinoma,Cancer (solid tumor)
+Chronic-Limb-Threatening-Ischemia,Cardiovascular and respiratory
+Chronic-Recurrent-Multifocal-Osteomyelitis,Autoimmune and inflammatory
+Colitis-Lymphocytic,Autoimmune and inflammatory
+Colitis-Ulcerative,Autoimmune and inflammatory
+Collagen-Vi-Related-Muscular-Dystrophy,Neurological and psychiatric
+Colonic-Neoplasms,Cancer (solid tumor)
+Colorectal-Neoplasms-Hereditary-Nonpolyposis,Cancer (solid tumor)
+Colorectal-Neoplasms,Cancer (solid tumor)
+Common-Cold,Infection
+Common-Variable-Immunodeficiency,Autoimmune and inflammatory
+Conjunctival-Neoplasms,Cancer (solid tumor)
+Coronavirus-Infections,Infection
+Covid-19,Infection
+Crohn-Disease,Autoimmune and inflammatory
+Cryopyrin-Associated-Periodic-Syndromes,Autoimmune and inflammatory
+Cystadenocarcinoma-Serous,Cancer (solid tumor)
+Cytomegalovirus-Infections,Infection
+Dengue,Infection
+Depressive-Disorder-Major,Neurological and psychiatric
+Dermatitis-Allergic-Contact,Autoimmune and inflammatory
+Dermatitis-Atopic,Autoimmune and inflammatory
+Dermatomyositis,Autoimmune and inflammatory
+Desmoplastic-Small-Round-Cell-Tumor,Cancer (solid tumor)
+Diabetes-Mellitus-Type-1,Metabolic and endocrine
+Diabetes-Mellitus-Type-2,Metabolic and endocrine
+Diabetes-Mellitus,Metabolic and endocrine
+Diabetic-Nephropathies,Metabolic and endocrine
+Diabetic-Neuropathies,Metabolic and endocrine
+Diffuse-Intrinsic-Pontine-Glioma,Cancer (solid tumor)
+Diffuse-Large-b-Cell-Lymphoma,Blood cancer
+Dna-Virus-Infections,Infection
+Down-Syndrome,Neurological and psychiatric
+Drug-Eruptions,Skin and connective tissue
+Endometrial-Neoplasms,Cancer (solid tumor)
+Endometrial-Stromal-Tumors,Cancer (solid tumor)
+Endometriosis,Reproductive and pregnancy
+Enterovirus-Infections,Infection
+Eosinophilic-Esophagitis,Autoimmune and inflammatory
+Ependymoma,Cancer (solid tumor)
+Epididymitis,Reproductive and pregnancy
+Epilepsy-Temporal-Lobe,Neurological and psychiatric
+Erythroderma-Congenital-with-Palmoplantar-Keratoderma-Hypotrichosis-and-Hyper-Ige,Skin and connective tissue
+Esophageal-Achalasia,"Digestive, liver and kidney"
+Esophageal-Neoplasms,Cancer (solid tumor)
+Esophageal-Squamous-Cell-Carcinoma,Cancer (solid tumor)
+Esophagitis,"Digestive, liver and kidney"
+Familial-Mediterranean-Fever,Autoimmune and inflammatory
+Fetal-Growth-Retardation,Reproductive and pregnancy
+Fetal-Inflammatory-Response-Syndrome,Autoimmune and inflammatory
+Fibrolamellar-Carcinoma,Cancer (solid tumor)
+Fibrolamellar-Hepatocellular-Carcinoma,Cancer (solid tumor)
+Fibroma,Cancer (solid tumor)
+Fibrosarcoma,Cancer (solid tumor)
+Fibrosis,Skin and connective tissue
+Fibrous-Dysplasia-of-Bone,Skin and connective tissue
+Focal-Cortical-Dysplasia,Neurological and psychiatric
+Follicular-Neoplasm,Cancer (solid tumor)
+Fragile-x-Syndrome,Neurological and psychiatric
+Gallbladder-Neoplasms,Cancer (solid tumor)
+Ganglioglioma,Cancer (solid tumor)
+Ganglioneuroma,Cancer (solid tumor)
+Gastro-Enteropancreatic-Neuroendocrine-Tumor,Cancer (solid tumor)
+Gastroesophageal-Reflux,"Digestive, liver and kidney"
+Gastrointestinal-Stromal-Tumors,Cancer (solid tumor)
+Gastroparesis,"Digestive, liver and kidney"
+Giant-Cell-Arteritis,Autoimmune and inflammatory
+Gingivitis,"Digestive, liver and kidney"
+Glioblastoma,Cancer (solid tumor)
+Glioma,Cancer (solid tumor)
+Glomerulonephritis-Iga,Autoimmune and inflammatory
+Glomerulonephritis-Membranoproliferative,Autoimmune and inflammatory
+Glomerulonephritis-Membranous,Autoimmune and inflammatory
+Glomerulosclerosis-Focal-Segmental,"Digestive, liver and kidney"
+Glucose-Intolerance,Metabolic and endocrine
+Gonorrhea,Infection
+Graft-vs-Host-Disease,Autoimmune and inflammatory
+Haemophilus-Infections,Infection
+Hantavirus-Infections,Infection
+Head-and-Neck-Neoplasms,Cancer (solid tumor)
+Heart-Failure-Systolic,Cardiovascular and respiratory
+Heart-Failure,Cardiovascular and respiratory
+Heart-Septal-Defects-Ventricular,Cardiovascular and respiratory
+Heartburn,"Digestive, liver and kidney"
+Hemangiosarcoma,Cancer (solid tumor)
+Hemorrhagic-Fever-Ebola,Infection
+Hepatitis-Autoimmune,Autoimmune and inflammatory
+Hepatitis-Chronic,"Digestive, liver and kidney"
+Hepatitis-b,Infection
+Hepatitis-c,Infection
+Hepatitis,"Digestive, liver and kidney"
+Hepatoblastoma,Cancer (solid tumor)
+Hereditary-Autoinflammatory-Diseases,Autoimmune and inflammatory
+Hidradenitis-Suppurativa,Autoimmune and inflammatory
+Hirschsprung-Disease,"Digestive, liver and kidney"
+Hiv-Infections,Infection
+Hodgkin-Disease,Blood cancer
+Hookworm-Infections,Infection
+Huntington-Disease,Neurological and psychiatric
+Hyperkeratosis-Epidermolytic,Skin and connective tissue
+Hyperplasia,Cancer (solid tumor)
+Hypertension-Pulmonary,Cardiovascular and respiratory
+Hypertension,Cardiovascular and respiratory
+Hypogonadism-and-Testicular-Atrophy,Metabolic and endocrine
+Hypoplastic-Left-Heart-Syndrome,Cardiovascular and respiratory
+Hypoxia-Ischemia-Brain,Neurological and psychiatric
+Ichthyosiform-Erythroderma-Congenital,Skin and connective tissue
+Ichthyosis-Lamellar,Skin and connective tissue
+Idiopathic-Noncirrhotic-Portal-Hypertension,"Digestive, liver and kidney"
+Idiopathic-Pulmonary-Fibrosis,Cardiovascular and respiratory
+Implant-Capsular-Contracture,Other
+Infertility,Reproductive and pregnancy
+Inflammatory-Bowel-Diseases,Autoimmune and inflammatory
+Influenza-Human,Infection
+Insulin-Resistance,Metabolic and endocrine
+Intestinal-Polyposis,Cancer (solid tumor)
+Intracranial-Aneurysm,Neurological and psychiatric
+Irritable-Bowel-Syndrome,"Digestive, liver and kidney"
+Keloid,Skin and connective tissue
+Keratosis-Actinic,Skin and connective tissue
+Kidney-Calculi,"Digestive, liver and kidney"
+Kidney-Chromophobe,Cancer (solid tumor)
+Kidney-Neoplasms,Cancer (solid tumor)
+Laryngeal-Neoplasms,Cancer (solid tumor)
+Leiomyoma,Cancer (solid tumor)
+Leiomyosarcoma,Cancer (solid tumor)
+Leishmaniasis,Infection
+Leukemia-Lymphocytic-Chronic-b-Cell,Blood cancer
+Leukemia-Megakaryoblastic-Acute,Blood cancer
+Leukemia-Myeloid-Acute,Blood cancer
+Leukemia-Myelomonocytic-Chronic,Blood cancer
+Leukemia-Myelomonocytic-Juvenile,Blood cancer
+Lewy-Body-Disease,Neurological and psychiatric
+Lichen-Planus,Autoimmune and inflammatory
+Lipoma,Cancer (solid tumor)
+Liposarcoma,Cancer (solid tumor)
+Liver-Cirrhosis,"Digestive, liver and kidney"
+Liver-Diseases,"Digestive, liver and kidney"
+Lung-Diseases-Interstitial,Cardiovascular and respiratory
+Lung-Neoplasms,Cancer (solid tumor)
+Lupus-Erythematosus-Systemic,Autoimmune and inflammatory
+Lupus-Nephritis,Autoimmune and inflammatory
+Lymphoma-Follicular,Blood cancer
+Lymphoma-b-Cell-Marginal-Zone,Blood cancer
+Lymphoma-t-Cell-Peripheral,Blood cancer
+Lymphoma-t-Cell,Blood cancer
+Lymphoma,Blood cancer
+Macrophage-Activation-Syndrome,Autoimmune and inflammatory
+Malaria,Infection
+Medulloblastoma,Cancer (solid tumor)
+Melanocytic-Nevus-Syndrome-Congenital,Skin and connective tissue
+Melanoma,Cancer (solid tumor)
+Meningioma,Cancer (solid tumor)
+Mesothelioma,Cancer (solid tumor)
+Metabolically-Unhealthy-Obesity,Metabolic and endocrine
+Metaplasia,Cancer (solid tumor)
+Metapneumovirus,Infection
+Mitochondrial-Myopathies,Neurological and psychiatric
+Monoclonal-Gammopathy-of-Undetermined-Significance,Blood cancer
+Mouth-Neoplasms,Cancer (solid tumor)
+Multiple-Myeloma,Blood cancer
+Multiple-Sclerosis,Autoimmune and inflammatory
+Multiple-System-Atrophy,Neurological and psychiatric
+Muscular-Dystrophy-Facioscapulohumeral,Neurological and psychiatric
+Mycosis-Fungoides,Blood cancer
+Myelodysplastic-Syndromes,Blood cancer
+Myeloproliferative-Disorders,Blood cancer
+Myocardial-Ischemia,Cardiovascular and respiratory
+Myoepithelioma,Cancer (solid tumor)
+Myofibromatosis,Cancer (solid tumor)
+Myositis-Inclusion-Body,Autoimmune and inflammatory
+Myotonic-Dystrophy,Neurological and psychiatric
+Nasopharyngeal-Carcinoma,Cancer (solid tumor)
+Necrobiosis-Lipoidica,Skin and connective tissue
+Neoplasms-Neuroepithelial,Cancer (solid tumor)
+Neoplasms-Plasma-Cell,Blood cancer
+Neoplasms-Squamous-Cell,Cancer (solid tumor)
+Nephrosis-Lipoid,"Digestive, liver and kidney"
+Netherton-Syndrome,Skin and connective tissue
+Neuroblastoma,Cancer (solid tumor)
+Neuroectodermal-Tumor-Melanotic,Cancer (solid tumor)
+Neurofibroma,Cancer (solid tumor)
+Neurofibrosarcoma,Cancer (solid tumor)
+Nevus-Pigmented,Skin and connective tissue
+Non-Alcoholic-Fatty-Liver-Disease,Metabolic and endocrine
+Non-Erosive-Reflux-Disease,"Digestive, liver and kidney"
+Obesity-Morbid,Metabolic and endocrine
+Obesity,Metabolic and endocrine
+Oligodendroastrocytoma,Cancer (solid tumor)
+Oligodendroglioma,Cancer (solid tumor)
+Opioid-Related-Disorders,Neurological and psychiatric
+Osteosarcoma,Cancer (solid tumor)
+Ovarian-Neoplasms,Cancer (solid tumor)
+Pancreatic-Adenoma,Cancer (solid tumor)
+Pancreatic-Neoplasms,Cancer (solid tumor)
+Parkinson-Disease,Neurological and psychiatric
+Pelvic-Organ-Prolapse,Reproductive and pregnancy
+Periodontitis,"Digestive, liver and kidney"
+Peripheral-Arterial-Disease,Cardiovascular and respiratory
+Perivascular-Epithelioid-Cell-Neoplasms,Cancer (solid tumor)
+Pheochromocytoma-Paraganglioma,Cancer (solid tumor)
+Pituitary-Acth-Hypersecretion,Metabolic and endocrine
+Pituitary-Neoplasms,Cancer (solid tumor)
+Pityriasis-Rubra-Pilaris,Skin and connective tissue
+Pneumococcal-Infections,Infection
+Pneumonia-Bacterial,Infection
+Polycystic-Ovary-Syndrome,Metabolic and endocrine
+Polymyositis,Autoimmune and inflammatory
+Polyps,Cancer (solid tumor)
+Pre-Eclampsia,Reproductive and pregnancy
+Precursor-Cell-Lymphoblastic-Leukemia-Lymphoma,Blood cancer
+Prediabetic-State,Metabolic and endocrine
+Pregnancy-Loss-Recurrent-Susceptibility-to-1,Reproductive and pregnancy
+Pregnancy-Tubal,Reproductive and pregnancy
+Premature-Birth,Reproductive and pregnancy
+Prostatic-Hyperplasia,Reproductive and pregnancy
+Prostatic-Neoplasms,Cancer (solid tumor)
+Pruritus,Skin and connective tissue
+Pseudolymphoma,Blood cancer
+Pseudotumor-Cerebri,Neurological and psychiatric
+Psoriasis,Autoimmune and inflammatory
+Pterygium,Other
+Pulmonary-Arterial-Hypertension,Cardiovascular and respiratory
+Pulmonary-Disease-Chronic-Obstructive,Cardiovascular and respiratory
+Rectal-Neoplasms,Cancer (solid tumor)
+Reperfusion-Injury,Cardiovascular and respiratory
+Respiratory-Distress-Syndrome,Cardiovascular and respiratory
+Respiratory-Syncytial-Virus-Infections,Infection
+Retinoblastoma,Cancer (solid tumor)
+Rett-Syndrome,Neurological and psychiatric
+Rhabdoid-Tumor,Cancer (solid tumor)
+Rhabdomyosarcoma-Alveolar,Cancer (solid tumor)
+Rhabdomyosarcoma-Embryonal,Cancer (solid tumor)
+Rhabdomyosarcoma,Cancer (solid tumor)
+Rheumatic-Fever,Autoimmune and inflammatory
+Rheumatoid-Arthritis-Systemic-Juvenile,Autoimmune and inflammatory
+Rhinitis-Allergic-Seasonal,Autoimmune and inflammatory
+Rhinitis-Allergic,Autoimmune and inflammatory
+Rna-Virus-Infections,Infection
+Sarcoidosis,Autoimmune and inflammatory
+Sarcoma-Alveolar-Soft-Part,Cancer (solid tumor)
+Sarcoma-Ewing,Cancer (solid tumor)
+Sarcoma-Kaposi,Cancer (solid tumor)
+Sarcoma-Synovial,Cancer (solid tumor)
+Sarcoma,Cancer (solid tumor)
+Sarcopenia,Metabolic and endocrine
+Scabies,Infection
+Schistosomiasis,Infection
+Schizophrenia,Neurological and psychiatric
+Scleroderma-Localized,Autoimmune and inflammatory
+Sepsis,Infection
+Sj-Gren-Mikulicz-Syndrome,Autoimmune and inflammatory
+Sjogren-s-Syndrome,Autoimmune and inflammatory
+Small-Cell-Lung-Carcinoma,Cancer (solid tumor)
+Spondylitis-Ankylosing,Autoimmune and inflammatory
+Squamous-Cell-Carcinoma-of-Head-and-Neck,Cancer (solid tumor)
+Still-s-Disease-Adult-Onset,Autoimmune and inflammatory
+Stomach-Neoplasms,Cancer (solid tumor)
+Streptococcal-Infections,Infection
+Substance-Related-Disorders,Neurological and psychiatric
+Systemic-Inflammatory-Response-Syndrome,Autoimmune and inflammatory
+Thymoma,Cancer (solid tumor)
+Thyroid-Cancer-Papillary,Cancer (solid tumor)
+Thyroid-Carcinoma-Anaplastic,Cancer (solid tumor)
+Thyroid-Neoplasms,Cancer (solid tumor)
+Tongue-Neoplasms,Cancer (solid tumor)
+Tuberculosis-Pulmonary,Infection
+Tuberculosis,Infection
+Tuberous-Sclerosis,Neurological and psychiatric
+Uremia,"Digestive, liver and kidney"
+Urinary-Bladder-Neoplasms,Cancer (solid tumor)
+Uterine-Cervical-Dysplasia,Reproductive and pregnancy
+Uterine-Cervical-Neoplasms,Cancer (solid tumor)
+Uterine-Cervicitis,Infection
+Vaginosis-Bacterial,Infection
+Ventricular-Dysfunction-Right,Cardiovascular and respiratory
+Vexas-Syndrome,Autoimmune and inflammatory
+Virus-Diseases,Infection
+Williams-Syndrome,Neurological and psychiatric
+Wilms-Tumor,Cancer (solid tumor)
+Zika-Virus-Infection,Infection

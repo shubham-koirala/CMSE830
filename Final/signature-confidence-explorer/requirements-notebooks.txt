@@ -1,0 +1,6 @@
+# Extra packages to run the notebooks (the app itself only needs requirements.txt)
+-r requirements.txt
+jupyter
+matplotlib>=3.8
+scikit-learn>=1.3
+statsmodels>=0.14

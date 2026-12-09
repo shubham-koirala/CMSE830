@@ -1,0 +1,26 @@
+{
+  "n_diseases": 350,
+  "n_symbols_total": 52182,
+  "n_genes_kept": 11220,
+  "share_cells_missing": 0.6108,
+  "share_cells_clipped": 0.0016,
+  "n_rows_k2plus": 2593078,
+  "n_diseases_k2plus": 137,
+  "share_I2_zero_k2plus": 0.313,
+  "n_model_rows": 137000,
+  "cap_per_disease": 1000,
+  "seed": 830,
+  "categories": {
+    "Cancer (solid tumor)": 113,
+    "Autoimmune and inflammatory": 52,
+    "Infection": 40,
+    "Cardiovascular and respiratory": 25,
+    "Neurological and psychiatric": 25,
+    "Digestive, liver and kidney": 24,
+    "Blood cancer": 21,
+    "Metabolic and endocrine": 18,
+    "Skin and connective tissue": 16,
+    "Reproductive and pregnancy": 13,
+    "Other": 3
+  }
+}
