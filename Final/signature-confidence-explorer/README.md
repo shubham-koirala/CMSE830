@@ -10,7 +10,6 @@ Researchers who pick a disease signature (for example for drug repurposing) and 
 | Midterm | Final |
 |---|---|
 | Confidence tiers by dataset count, per gene evidence, quality checks | Disease areas, PCA map, similar diseases, model of dataset disagreement (I²) |
-| Descriptive only | Dimension reduction, clustering, retrieval test, regression with grouped cross validation |
 
 App tabs: Start here, Explore a disease, Compare diseases, Disease areas, Similar diseases, Why datasets disagree, Data and preparation, Limitations.
 
@@ -45,7 +44,7 @@ AI_DISCLOSURE.md
 - Disease area is related to dataset support (chi square p = 0.012, Cramér's V = 0.25).
 - PC1 and PC2 explain 20.8% of variance together; clusters match areas only weakly.
 - Nearest neighbors share an area far above chance (high tier: 53% vs 22% expected), less so for low tier diseases.
-- I² is only partly predictable: RBF regression R² about 0.32, AUC 0.80 for I² of 50 or more; dataset count is the main driver, area adds little.
+- I² is only partly predictable: RBF regression R² about 0.32, AUC 0.80 for I² of 50 or more; dataset count, significance and effect size all contribute; area adds little.
 
 ## Limitations
 - Disease areas are my own rule based labels, not an official ontology.
