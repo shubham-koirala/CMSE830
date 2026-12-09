@@ -37,7 +37,7 @@ app.py
 requirements.txt, requirements-notebooks.txt
 data/processed/     tables, matrix, fitted model used by the app
 notebooks/          01 to 05
-docs/               midterm files (final report and slides go here)
+docs/               final report and slides
 AI_DISCLOSURE.md
 ```
 
