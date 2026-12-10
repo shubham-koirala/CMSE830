@@ -540,7 +540,7 @@ with tab_data:
         ["Duplicate gene symbols", f"{audit['dup_symbol_rows'] / audit['rows'] * 100:.1f}% of rows", "Kept. No ID is clearly right."],
         ["Skewed values", "p-values near 0, counts from 1 to 577", "-log10 for p, log axes, 3 tiers."],
         ["Integration", "350 per disease files, same columns", "Stacked into one table. No keys to merge."],
-        ["Encoding, scaling, imputation", "Disease is only a selector; nothing feeds a model", "N/A. Not needed for a descriptive app."],
+        ["Encoding, scaling, imputation", "Needed for the similarity matrix and I² model", "Areas one-hot encoded, features standardized, matrix gaps set to 0."],
     ], columns=["Check", "Found", "Decision"])
     st.table(checks.set_index("Check"))
     miss = pd.DataFrame({"Genes": ["1 dataset", "2+ datasets"], "pct": [na_k1 / audit["k1_rows"] * 100, 0.0]})
